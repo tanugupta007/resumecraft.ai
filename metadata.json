@@ -1,0 +1,6 @@
+{
+  "name": "ResumeCraft AI",
+  "description": "AI-powered resume builder with 8 ATS-friendly templates, real-time A4 preview, job description analyzer, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
